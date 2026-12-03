@@ -4,4 +4,4 @@ Khronos `libVkLayer_khronos_validation.so` for `arm64-v8a`. Add this brick to a 
 
 ## Screenshots
 
-![Build Profiles panel in Studio with an Android Client profile and a ready Android toolchain](Brick~/Presentation/screenshot-1.png)
+![Build Profiles panel in Studio with an Android Client profile and a ready Android toolchain](Presentation~/screenshot-1.png)
