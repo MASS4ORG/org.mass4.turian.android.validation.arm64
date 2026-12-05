@@ -1,6 +1,6 @@
 {
   "id": "org.mass4.turian.android.validation.arm64",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "displayName": "Android Vulkan Validation (arm64)",
   "description": "Khronos Vulkan validation layer for arm64-v8a, packaged only into Android development builds.",
   "author": "MASS4",
